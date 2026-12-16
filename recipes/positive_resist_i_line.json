@@ -1,0 +1,13 @@
+{
+  "name": "positive resist, i-line, 100 mm wafer",
+  "coat": {"dispense_ml": 2.0, "dispense_rpm": 500, "spin_rpm": 4000, "ramp_rpm_s": 2000, "spin_time_s": 30},
+  "soft_bake": {"temp_c": 100, "time_s": 60, "tolerance_c": 1.0},
+  "exposure": {
+    "dose_mj_cm2": 120, "wavelength_nm": 365, "uv_power_pct": 100,
+    "field_w_mm": 20, "field_h_mm": 20, "wafer_diameter_mm": 100, "edge_exclusion_mm": 3,
+    "mark_separation_mm": 8, "align_tolerance_um": 0.25
+  },
+  "peb": {"temp_c": 110, "time_s": 60, "tolerance_c": 1.0},
+  "develop": {"develop_time_s": 60, "rinse_s": 30, "spin_dry_rpm": 3000, "spin_dry_s": 20},
+  "hard_bake": {"temp_c": 120, "time_s": 120, "tolerance_c": 1.5}
+}
